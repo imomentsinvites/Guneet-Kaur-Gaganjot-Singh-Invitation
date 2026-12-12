@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { MapPin, ExternalLink, X, ChevronUp } from "lucide-react";
 import type { CSSProperties } from "react";
 import type { WeddingEvent } from "../data/events";
@@ -75,6 +76,7 @@ export default function EventSection({ event }: { event: WeddingEvent }) {
                         <div className="ceremony-entry" key={`${ceremony.name}-${ceremonyIndex}`}>
                           <div className="ceremony-item">
                             <h3>{ceremony.name}</h3>
+                            {ceremony.subtitle && <p className="ceremony-subtitle">{ceremony.subtitle}</p>}
                             <p className="ceremony-time">{ceremony.time}</p>
                           </div>
                           {showVenue && (
@@ -102,7 +104,7 @@ export default function EventSection({ event }: { event: WeddingEvent }) {
       </div>
       <span className="event-side-note" aria-hidden="true">A DAY TO REMEMBER</span>
 
-      {wardrobeOpen && (
+      {wardrobeOpen && createPortal((
         <div className="wardrobe-backdrop" role="presentation" onMouseDown={e => { if (e.target === e.currentTarget) setWardrobeOpen(false); }}>
           <section className="wardrobe-modal" role="dialog" aria-modal="true" aria-labelledby={`wardrobe-${event.id}`}>
             <button className="wardrobe-close-icon" type="button" aria-label="Close wardrobe" onClick={() => setWardrobeOpen(false)}><X size={22} /></button>
@@ -115,7 +117,7 @@ export default function EventSection({ event }: { event: WeddingEvent }) {
             <button className="wardrobe-close-button" type="button" onClick={() => setWardrobeOpen(false)}>CLOSE</button>
           </section>
         </div>
-      )}
+      ), document.body)}
     </section>
   );
 }
