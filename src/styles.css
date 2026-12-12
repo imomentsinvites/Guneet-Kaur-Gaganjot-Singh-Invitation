@@ -253,7 +253,7 @@ footer{font-size:11px;line-height:1.5;letter-spacing:.16em}
 
 
 /* Couple photo reveal, matching the companion invitation's scratch interaction. */
-.couple-reveal-section{position:relative;padding:72px 18px 64px;text-align:center;background:#f8f5ed;overflow:hidden}
+.couple-reveal-section{position:relative;padding:72px 18px 64px;text-align:center;background:radial-gradient(ellipse at 50% 18%,rgba(255,250,245,.92) 0%,rgba(255,239,232,.72) 42%,transparent 76%),linear-gradient(180deg,#f8e8e1 0%,#f9e9e5 52%,#fff1e9 100%);overflow:hidden}
 .couple-reveal-section h2{font:clamp(38px,8vw,50px)/1.12 'Great Vibes',cursive;color:#8e203e;margin:7px 0 16px}
 .couple-reveal-frame{position:relative;width:min(86vw,370px);aspect-ratio:2/3;margin:0 auto 18px;border:1px solid #d5c49d;border-radius:28px;background:#fff;box-shadow:0 14px 34px #493b3d20;overflow:hidden;isolation:isolate}
 .couple-reveal-underlay{position:absolute;inset:0}
