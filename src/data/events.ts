@@ -4,6 +4,7 @@ export type Ceremony = {
   venue?: string;
   address?: string;
   mapUrl?: string;
+  subtitle?: string;
 };
 
 export type EventDay = {
@@ -24,10 +25,10 @@ export type WeddingEvent = {
   particle: "leaf" | "marigold" | "rose";
 };
 
-const laFalcon = {
-  venue: "HOTEL LA FALCON",
-  address: "Model Town, Rohtak",
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+La+Falcon+Model+Town+Rohtak",
+const goldenMomentsVenue = {
+  venue: "918/27 GANDHI NAGAR",
+  address: "Near Lovely Binding House, Rohtak, Haryana",
+  mapUrl: "https://maps.app.goo.gl/wLpwcLst9Ua68XY96?g_st=ic",
 };
 
 export const events: WeddingEvent[] = [
@@ -36,9 +37,9 @@ export const events: WeddingEvent[] = [
     title: "Golden Moments",
     eyebrow: "Blessings, traditions & joyful beginnings",
     days: [
-      { dateLabel: "Friday, 15th January, 2027", ceremonies: [{ name: "Aarambh Shri Akhand Path Sahib", time: "10:00 AM", ...laFalcon }] },
-      { dateLabel: "Sunday, 17th January, 2027", ceremonies: [{ name: "Bhog", time: "11:00 AM", ...laFalcon }] },
-      { dateLabel: "Thursday, 28th January, 2027", ceremonies: [{ name: "Mehndi", time: "04:00 PM", ...laFalcon }] },
+      { dateLabel: "Friday, 15th January, 2027", ceremonies: [{ name: "Aarambh Shri Akhand Path Sahib", time: "10:00 AM", ...goldenMomentsVenue }] },
+      { dateLabel: "Sunday, 17th January, 2027", ceremonies: [{ name: "Bhog - Akhand Path Sahib", subtitle: "Followed by Lunch", time: "11:00 AM", ...goldenMomentsVenue }] },
+      { dateLabel: "Thursday, 28th January, 2027", ceremonies: [{ name: "Mehndi", time: "04:00 PM", ...goldenMomentsVenue }] },
     ],
     paletteTitle: "Punjabi traditional for Akhand Path · Greens for Bhog & Mehendi",
     palette: [
@@ -55,7 +56,7 @@ export const events: WeddingEvent[] = [
     title: "Where Forever Begins",
     eyebrow: "A promise, a ring & a lifetime",
     days: [
-      { dateLabel: "Friday, 29th January, 2027", ceremonies: [{ name: "Sagan / Ring Ceremony", time: "06:00 PM", venue: "MAHARAJA PALACE", address: "Delhi Road, Rohtak", mapUrl: "https://www.google.com/maps/search/?api=1&query=Maharaja+Palace+Delhi+Road+Rohtak" }] },
+      { dateLabel: "Friday, 29th January, 2027", ceremonies: [{ name: "The Golden Promise - Sagan & Ring Ceremony", time: "06:00 PM", venue: "MAHARAJA PALACE", address: "Delhi Road, Rohtak", mapUrl: "https://www.google.com/maps/search/?api=1&query=Maharaja+Palace+Delhi+Road+Rohtak" }] },
     ],
     paletteTitle: "Blingy",
     palette: [
@@ -69,12 +70,12 @@ export const events: WeddingEvent[] = [
   },
   {
     id: "haldi-jaggo",
-    title: "Haldi & Jaggo",
+    title: "Turmeric Tales & Jashan-e-Jaggo",
     eyebrow: "Sunshine, colour & a night of celebration",
     days: [
       { dateLabel: "Saturday, 30th January, 2027", ceremonies: [
-        { name: "Haldi", time: "11:00 AM", ...laFalcon },
-        { name: "Jaggo", time: "06:00 PM", ...laFalcon },
+        { name: "Turmeric Tales", time: "11:00 AM", ...goldenMomentsVenue },
+        { name: "Jashan-e-Jaggo", time: "06:00 PM", ...goldenMomentsVenue },
       ] },
     ],
     paletteTitle: "Lavender & pastels",
