@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import { ArrowDown, Heart, Phone, Volume2, VolumeX } from "lucide-react";
 import ScrollCue from "./components/ScrollCue";
 import ScratchCard from "./components/ScratchCard";
+import CoupleReveal from "./components/CoupleReveal";
 import EventSection from "./components/EventSection";
 import { events, rsvpContacts } from "./data/events";
 
@@ -168,6 +169,8 @@ export default function App() {
         </div>
         <SceneParticles type="rose" count={6} />
       </section>
+
+      <CoupleReveal />
 
       <section className="festivities-intro" id="festivities">
         <div className="intro-flourish" data-reveal>✦ ✦ ✦</div>

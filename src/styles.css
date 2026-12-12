@@ -250,3 +250,21 @@ footer{font-size:11px;line-height:1.5;letter-spacing:.16em}
 .presence-scene{position:relative;text-align:center;padding:88px 22px 82px;background:linear-gradient(180deg,#f8e8e1,#fff5ec)}
 .family-names{font:clamp(25px,6vw,43px) 'Playfair Display',serif;color:#6a1229;margin:22px auto 0;white-space:nowrap}
 .family-flourish{margin-top:18px;color:#bd8845;font-size:24px}
+
+
+/* Couple photo reveal, matching the companion invitation's scratch interaction. */
+.couple-reveal-section{position:relative;padding:72px 18px 64px;text-align:center;background:#f8f5ed;overflow:hidden}
+.couple-reveal-section h2{font:clamp(38px,8vw,50px)/1.12 'Great Vibes',cursive;color:#8e203e;margin:7px 0 16px}
+.couple-reveal-frame{position:relative;width:min(86vw,370px);aspect-ratio:2/3;margin:0 auto 18px;border:1px solid #d5c49d;border-radius:28px;background:#fff;box-shadow:0 14px 34px #493b3d20;overflow:hidden;isolation:isolate}
+.couple-reveal-underlay{position:absolute;inset:0}
+.couple-reveal-underlay img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.couple-reveal-frame canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;touch-action:none;cursor:crosshair}
+.couple-reveal-frame.is-revealed{animation:softReveal .6s ease both}
+.couple-reveal-frame.is-revealed canvas{display:none}
+.couple-reveal-section .scratch-hint{font:italic 14px 'Cormorant Garamond',serif;color:#8e8175}
+.ceremony-subtitle{margin:0 0 5px;color:#765b50;font:italic 18px/1.3 'Cormorant Garamond',serif}
+
+/* Keep dress-code dialogs anchored to the viewport, even from a scrolled event panel. */
+.wardrobe-backdrop{position:fixed;inset:0;z-index:9999;align-items:center;justify-content:center;padding: max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain}
+.wardrobe-modal{width:min(100%,680px);max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 24px);max-height:calc(100vh - 24px);margin:auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border-bottom:1px solid rgba(194,165,119,.4);border-radius:30px;padding-bottom:30px}
+@media(max-width:680px){.wardrobe-backdrop{align-items:center}.wardrobe-modal{max-height:calc(100dvh - 24px);border-radius:28px;padding:54px 22px 28px}.wardrobe-close-icon{position:sticky;float:right;top:-42px;margin-bottom:-30px;z-index:2}}
