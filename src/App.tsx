@@ -44,14 +44,19 @@ function Countdown() {
   ] as const;
 
   return (
-    <div className="countdown-grid">
-      {units.map(([label, value], index) => (
-        <div className="count-unit" data-reveal key={label} style={{ transitionDelay: `${index * 90}ms` }}>
-          <strong>{String(value).padStart(2, "0")}</strong>
-          <span>{label}</span>
-        </div>
-      ))}
-    </div>
+    <section className="countdown-section" id="countdown">
+      <span className="eyebrow" data-reveal>THE BIG DAY IS APPROACHING</span>
+      <h2 className="script-heading" data-reveal>Counting Down to Forever</h2>
+      <p className="countdown-date" data-reveal>31 JANUARY 2027</p>
+      <div className="countdown-grid">
+        {units.map(([label, value], index) => (
+          <div className="count-unit" data-reveal key={label} style={{ transitionDelay: `${index * 90}ms` }}>
+            <strong>{String(value).padStart(2, "0")}</strong>
+            <span>{label}</span>
+          </div>
+        ))}
+      </div>
+    </section>
   );
 }
 
@@ -171,6 +176,7 @@ export default function App() {
       </section>
 
       <CoupleReveal />
+      <Countdown />
 
       <section className="festivities-intro" id="festivities">
         <div className="intro-flourish" data-reveal>✦ ✦ ✦</div>
@@ -221,17 +227,6 @@ export default function App() {
         <SceneParticles type="rose" count={5} />
       </section>
 
-      <section className="finale-scene">
-        <div className="finale-arch" aria-hidden="true" />
-        <span className="eyebrow" data-reveal>THE MOMENT IS GETTING CLOSER</span>
-        <h2 className="script-heading" data-reveal>Counting down to</h2>
-        <div className="forever" data-reveal>Forever</div>
-        <Countdown />
-        <div className="finale-divider" data-reveal>✦ ✦ ✦</div>
-        <h3 className="closing-names" data-reveal>Guneet <span>weds</span> Gaganjot</h3>
-        <p className="closing-date" data-reveal>31 JANUARY 2027</p>
-        <Heart className="closing-heart" size={18} />
-      </section>
       <footer>MADE WITH LOVE · GUNEET WEDS GAGANJOT</footer>
       <a className="top-button" href="#top" aria-label="Back to top">↑</a>
     </main>
